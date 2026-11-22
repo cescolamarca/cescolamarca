@@ -3,8 +3,8 @@
 **Undergraduate in Computer Engineering & Statistics for Big Data** at the [University of Salerno](https://www.unisa.it/)  
 **Student Researcher** at the [National Institute of Geophysics and Volcanology (INGV) — Osservatorio Vesuviano](https://www.ov.ingv.it/)
 
-- **Education:** Concurrent BSc in **Computer Engineering** (*Software Track*, Unweighted GPA: **29.79/30**) and BSc in **Statistics for Big Data** (Unweighted GPA: **30/30**) under Italian Law 33/2022.
-- **Research at INGV:** Co-designing **ARGOS** (natural-language querying and metadata verification over georeferenced drone surveys in PostgreSQL/PostGIS) and a two-stage aerial infrared computer vision pipeline (**YOLO + U-Net/ResUNet**) for volcanic thermal monitoring in the Campi Flegrei area.
+- **Education:** Concurrent BSc in **Statistics for Big Data** (Unweighted GPA: **30/30**) and BSc in **Computer Engineering** (*Software Track*, Unweighted GPA: **29.79/30**; 195 ECTS study plan) under Italian Law 33/2022.
+- **Research at INGV:** Co-designing **ARGOS** (an AI-assisted system for natural-language querying of georeferenced drone surveys with a metadata tagging protocol and multi-agent LLM source-data verification) and analysing European U-space integration and AI-assisted detection of thermal anomalies in infrared surveys for Campi Flegrei volcanic monitoring.
 - **Programs & Mentorship:** [ELICSIR Foundation](https://www.elicsir.it/) Scholar ([*BOOST Summer School 2026 — Part I*](https://www.elicsir.it/eventi/scuola-estiva-boost-2026--prima-parte) & [*Part II*](https://www.elicsir.it/eventi/scuola-estiva-boost-2026-seconda-parte), [*Futuro Annunciato 2026*](https://www.elicsir.it/eventi/futuro-annunciato-2026)) · [Lead The Future](https://www.leadthefuture.tech/) Mentee.
 
 ---
@@ -25,10 +25,10 @@
 | Project | Stack | Overview |
 | :--- | :--- | :--- |
 | **[Examable](https://github.com/cescolamarca/examable)** | `Python` `FastAPI` `PostgreSQL` `OCR` `LLM` | Past-exam ingestion and study platform: `pypdf` → `pdfminer` → Tesseract OCR → multimodal LLM fallback pipeline, canonical SHA-1 cross-session deduplication, and SM-2 spaced repetition (109 tests, ~90% coverage, CI, Docker). |
-| **[Pico](https://github.com/cescolamarca/pico)** | `MicroPython` `ESP32` `SSD1309` `Embedded` | Custom frozen MicroPython v1.29.0 firmware and 128×64 SPI OLED graphics engine for ESP32, featuring a deterministic 10 Hz loop, `@micropython.viper` rendering primitives, dual-edge GPIO debouncing, and bit-exact PC frame verification (heap free RAM increased from 25 kB to 116 kB). |
+| **Pico** | `MicroPython` `ESP32` `SSD1309` `Embedded` | Custom frozen MicroPython v1.29.0 firmware and 128×64 SPI OLED graphics engine for ESP32, featuring a deterministic 10 Hz loop, `@micropython.viper` rendering primitives, dual-edge GPIO debouncing, and bit-exact PC frame verification (heap free RAM increased from 25 kB to 116 kB). |
 | **[SignalLab](https://github.com/cescolamarca/signal_lab)** | `Python` `NumPy` `Matplotlib` `Streamlit` | Interactive Digital Signal Processing workbench for composite waveform synthesis, Nyquist sampling and aliasing visualization, and step-by-step discrete-time convolution · [Live App](https://signallab.streamlit.app/) |
-| **SafeStep** | `TypeScript` `React` `FastAPI` `PostGIS` `OSM` | Two-sided urban accessibility platform pairing Street View crowd-mapping with OSM PBF road ingestion and asynchronous multimodal AI obstacle detection · [National Finalist @ Invitalia Lab](https://www.laboratorioimprenditorialita.it/MTF//Content/about/Classificafinaleconindicazionedeiprimi15ammessiallhackathon.pdf) & [2nd Place @ SVST Hackathon](https://www.svst.it/hackathon/index.php/5-salerno/) |
+| **SafeStep** | `TypeScript` `React` `FastAPI` `PostgreSQL` `OSM` | Two-sided urban accessibility platform pairing Street View crowd-mapping with OSM PBF road ingestion and asynchronous multimodal AI obstacle detection · [National Finalist @ Invitalia Lab](https://www.laboratorioimprenditorialita.it/MTF//Content/about/Classificafinaleconindicazionedeiprimi15ammessiallhackathon.pdf) & [2nd Place @ SVST Hackathon](https://www.svst.it/hackathon/index.php/5-salerno/) |
 
 ---
 
-🌐 [cescolamarca.github.io](https://cescolamarca.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/cescolamarca) · ✉️ [f.lamarca15@studenti.unisa.it](mailto:f.lamarca15@studenti.unisa.it)
+💼 [LinkedIn](https://www.linkedin.com/in/cescolamarca) · ✉️ [f.lamarca15@studenti.unisa.it](mailto:f.lamarca15@studenti.unisa.it)
