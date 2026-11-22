@@ -5,7 +5,7 @@
 
 - **Education:** Concurrent BSc in **Statistics for Big Data** (Unweighted GPA: **30/30**) and BSc in **Computer Engineering** (*Software Track*, Unweighted GPA: **29.79/30**; 195 ECTS study plan) under Italian Law 33/2022.
 - **Research at INGV:** Co-designing **ARGOS** (an AI-assisted system for natural-language querying of georeferenced drone surveys with a metadata tagging protocol and multi-agent LLM source-data verification) and analysing European U-space integration and AI-assisted detection of thermal anomalies in infrared surveys for Campi Flegrei volcanic monitoring.
-- **Programs & Mentorship:** [ELICSIR Foundation](https://www.elicsir.it/) Scholar ([*BOOST Summer School 2026 — Part I*](https://www.elicsir.it/eventi/scuola-estiva-boost-2026--prima-parte) & [*Part II*](https://www.elicsir.it/eventi/scuola-estiva-boost-2026-seconda-parte), [*Futuro Annunciato 2026*](https://www.elicsir.it/eventi/futuro-annunciato-2026)) · [Lead The Future](https://www.leadthefuture.tech/) Mentee.
+- **Programs & Mentorship:** Selected participant at [ELICSIR Foundation](https://www.elicsir.it/) events ([*BOOST Summer School 2026 — Part I*](https://www.elicsir.it/eventi/scuola-estiva-boost-2026--prima-parte) & [*Part II*](https://www.elicsir.it/eventi/scuola-estiva-boost-2026-seconda-parte), [*Futuro Annunciato 2026*](https://www.elicsir.it/eventi/futuro-annunciato-2026)) · [Lead The Future](https://www.leadthefuture.tech/) Mentee.
 
 ---
 
