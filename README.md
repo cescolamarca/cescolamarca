@@ -1,14 +1,12 @@
-### Francesco Maria La Marca
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner-light.svg" alt="Francesco Maria La Marca — Computer Engineering &amp; Statistics @ University of Salerno · Research @ INGV" width="100%">
+  </picture>
+</p>
 
-Computer Engineering & Statistics undergrad at the University of Salerno.  
-Student researcher at INGV (Osservatorio Vesuviano).
-
-#### Some cool projects
-- **[examable](https://github.com/cescolamarca/examable)** - turns past-exam PDFs into a deduplicated question bank with practice simulations and SM-2 spaced repetition (FastAPI, PostgreSQL, OCR).
-- **[signal_lab](https://github.com/cescolamarca/signal_lab)** - interactive DSP demos for signal synthesis, sampling/aliasing, and discrete-time convolution ([live](https://signallab.streamlit.app/)).
-
-#### Publications
-- *U-Space in Emergency Management: UAS Thermal Monitoring for Volcanic Risks with AI Integration Perspectives: study case in Campi Flegrei volcanic area (Italy)* - IEEE ICECCME 2026.
-- *Design and Conceptual Framework of ARGOS: An AI-Assisted System for Managing Georeferenced Environmental Surveys using UAS* - IEEE ICECCME 2025 ([DOI](https://doi.org/10.1109/ICECCME64568.2025.11277836)).
-
-[LinkedIn](https://www.linkedin.com/in/cescolamarca) · [Email](mailto:f.lamarca15@studenti.unisa.it)
+<p align="center">
+  <a href="https://www.linkedin.com/in/cescolamarca"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/linkedin-dark.svg"><img src="assets/links/linkedin-light.svg" alt="LinkedIn"></picture></a>
+  <a href="https://doi.org/10.1109/ICECCME64568.2025.11277836"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/publications-dark.svg"><img src="assets/links/publications-light.svg" alt="Publications"></picture></a>
+  <a href="mailto:f.lamarca15@studenti.unisa.it"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/email-dark.svg"><img src="assets/links/email-light.svg" alt="Email"></picture></a>
+</p>
