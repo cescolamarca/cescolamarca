@@ -348,10 +348,7 @@ def main() -> None:
         print(f"Wrote {out_path} ({out_path.stat().st_size:,} bytes)")
 
     link_specs = {
-        "linkedin": "LinkedIn",
-        "publications": "Publications",
-        "email": "Email",
-        "website": "Website",
+        "contact": "Get in touch",
     }
     for slug, label in link_specs.items():
         (LINKS_DIR / f"{slug}-light.svg").write_text(build_link_svg(label, "#59636e"), encoding="utf-8")
